@@ -1,39 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="100%" height="100%" role="img" aria-label="zodicall">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="100%" height="100%" role="img" aria-label="zodicall">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#080807" />
-      <stop offset="100%" stop-color="#040404" />
-    </linearGradient>
-
-    <radialGradient id="aura" cx="50%" cy="45%" r="58%">
-      <stop offset="0%" stop-color="#c8ff00" stop-opacity="0.16" />
-      <stop offset="45%" stop-color="#c8ff00" stop-opacity="0.04" />
+    <radialGradient id="aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c8ff00" stop-opacity="0.07" />
       <stop offset="100%" stop-color="#050505" stop-opacity="0" />
     </radialGradient>
-
-    <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#c9c9c1" />
-      <stop offset="22%" stop-color="#ffffff" />
-      <stop offset="38%" stop-color="#f4f4ee" />
-      <stop offset="50%" stop-color="#b9b9b0" />
-      <stop offset="62%" stop-color="#ffffff" />
-      <stop offset="80%" stop-color="#e2e2d9" />
-      <stop offset="100%" stop-color="#bcbcb3" />
-      <animateTransform attributeName="gradientTransform" type="translate" values="-0.7 0;0.7 0;-0.7 0" dur="7s" repeatCount="indefinite" />
-    </linearGradient>
-
-    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
-      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1" />
-    </pattern>
-
-    <filter id="soft" x="-20%" y="-60%" width="140%" height="220%">
-      <feGaussianBlur stdDeviation="26" />
-    </filter>
-
-    <clipPath id="tickerClip">
-      <rect x="0" y="424" width="1200" height="96" />
-    </clipPath>
-
     <style>
       .mono {
         font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Courier New', monospace;
@@ -44,62 +14,20 @@
     </style>
   </defs>
 
-  <!-- Base -->
-  <rect width="1200" height="520" fill="url(#bg)" />
-  <rect width="1200" height="520" fill="url(#grid)" />
-  <rect width="1200" height="520" fill="url(#aura)" />
-
-  <!-- Orbit system -->
-  <g transform="rotate(-12 600 262)" opacity="0.95">
-    <ellipse cx="600" cy="262" rx="552" ry="188" fill="none" stroke="#20201c" stroke-width="1" />
-    <ellipse cx="600" cy="262" rx="552" ry="188" fill="none" stroke="#c8ff00" stroke-opacity="0.65" stroke-width="1.4" stroke-dasharray="2 14">
-      <animate attributeName="stroke-dashoffset" from="0" to="-64" dur="4s" repeatCount="indefinite" />
-    </ellipse>
-    <ellipse cx="600" cy="262" rx="470" ry="150" fill="none" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1" />
-
-    <circle r="5" fill="#c8ff00">
-      <animateMotion dur="15s" repeatCount="indefinite" path="M 48 262 A 552 188 0 1 1 1152 262 A 552 188 0 1 1 48 262" />
-    </circle>
-    <circle r="2.5" fill="#ffffff" opacity="0.8">
-      <animateMotion dur="15s" begin="-7.5s" repeatCount="indefinite" path="M 48 262 A 552 188 0 1 1 1152 262 A 552 188 0 1 1 48 262" />
-    </circle>
-  </g>
-
-  <!-- Corner marks -->
-  <g stroke="#3a3a34" stroke-width="1">
-    <path d="M 40 52 V 34 H 58" fill="none" />
-    <path d="M 1160 52 V 34 H 1142" fill="none" />
-    <path d="M 40 400 V 418 H 58" fill="none" transform="translate(0,-18)" />
-    <path d="M 1160 400 V 418 H 1142" fill="none" transform="translate(0,-18)" />
-  </g>
-
-  <!-- Micro labels -->
-  <text x="68" y="50" class="mono" font-size="10.5" fill="#6e6e66" letter-spacing="3">PORTFOLIO / VOL.02</text>
-  <g>
-    <circle cx="1016" cy="46" r="3" fill="#c8ff00">
-      <animate attributeName="opacity" values="1;0.2;1" dur="2.4s" repeatCount="indefinite" />
-    </circle>
-    <text x="1152" y="50" text-anchor="end" class="mono" font-size="10.5" fill="#9a9a90" letter-spacing="3">ONLINE — 2026</text>
-  </g>
-
-  <!-- Ambient title halo -->
-  <text x="600" y="316" text-anchor="middle" class="display" font-size="168" font-weight="900" fill="#c8ff00" opacity="0.16" filter="url(#soft)" textLength="1060" lengthAdjust="spacingAndGlyphs">ZODICALL</text>
+  <rect width="1200" height="420" fill="#050505" />
+  <rect width="1200" height="420" fill="url(#aura)" />
 
   <!-- Wordmark -->
-  <text x="600" y="316" text-anchor="middle" class="display" font-size="168" font-weight="900" fill="url(#chrome)" textLength="1060" lengthAdjust="spacingAndGlyphs">ZODICALL</text>
+  <text x="600" y="238" text-anchor="middle" class="display" font-size="164" font-weight="900" fill="#f2f2ec" letter-spacing="4">ZODICALL<tspan fill="#c8ff00">.</tspan></text>
 
-  <!-- Subline -->
-  <text x="600" y="392" text-anchor="middle" class="mono" font-size="12" fill="#8d8d84" letter-spacing="6">INDEPENDENT DEVELOPER  /  SYSTEMS  /  AI  /  INTERFACES</text>
+  <!-- Rule -->
+  <line x1="520" y1="286" x2="680" y2="286" stroke="#2a2a24" stroke-width="1" />
 
-  <!-- Divider -->
-  <line x1="40" y1="424" x2="1160" y2="424" stroke="#1b1b18" stroke-width="1" />
+  <!-- Caption -->
+  <text x="600" y="326" text-anchor="middle" class="mono" font-size="11" fill="#77776f" letter-spacing="6">INDEPENDENT DEVELOPER / SYSTEMS / AI / INTERFACES</text>
 
-  <!-- Ticker -->
-  <g clip-path="url(#tickerClip)">
-    <g>
-      <animateTransform attributeName="transform" type="translate" from="0 0" to="-2000 0" dur="24s" repeatCount="indefinite" />
-      <text x="0" y="484" class="display" font-size="34" font-weight="800" fill="#e9e9e1" letter-spacing="3" textLength="2000" lengthAdjust="spacing">BUILD COOL THINGS <tspan fill="#c8ff00">✦</tspan> SHIP FAST <tspan fill="#c8ff00">✦</tspan> BREAK THE DEFAULT <tspan fill="#c8ff00">✦</tspan> BUILD COOL THINGS <tspan fill="#c8ff00">✦</tspan> SHIP FAST <tspan fill="#c8ff00">✦</tspan> BREAK THE DEFAULT <tspan fill="#c8ff00">✦</tspan> </text>
-      <text x="2000" y="484" class="display" font-size="34" font-weight="800" fill="#e9e9e1" letter-spacing="3" textLength="2000" lengthAdjust="spacing">BUILD COOL THINGS <tspan fill="#c8ff00">✦</tspan> SHIP FAST <tspan fill="#c8ff00">✦</tspan> BREAK THE DEFAULT <tspan fill="#c8ff00">✦</tspan> BUILD COOL THINGS <tspan fill="#c8ff00">✦</tspan> SHIP FAST <tspan fill="#c8ff00">✦</tspan> BREAK THE DEFAULT <tspan fill="#c8ff00">✦</tspan> </text>
-    </g>
-  </g>
+  <!-- Signal -->
+  <circle cx="600" cy="96" r="2.5" fill="#c8ff00">
+    <animate attributeName="opacity" values="1;0.15;1" dur="3s" repeatCount="indefinite" />
+  </circle>
 </svg>
